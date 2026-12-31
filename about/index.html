@@ -2,106 +2,462 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>About AIMLBytes | Enterprise AI & Automation</title>
-  <meta name="description" content="Discover AIMLBytes, focused on Artificial Intelligence, Machine Learning and Enterprise Automation.">
-  <style>
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: Arial, sans-serif;
-      background: #081426;
-      color: #f1f5f9;
-      line-height: 1.7;
-    }
-    header {
-      padding: 22px 8%;
-      border-bottom: 1px solid #26364c;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-    }
-    .logo { font-size: 25px; font-weight: bold; color: #60a5fa; }
-    nav a {
-      color: #dbeafe;
-      text-decoration: none;
-      margin-left: 22px;
-    }
-    main {
-      max-width: 1000px;
-      margin: 75px auto;
-      padding: 0 25px;
-    }
-    .eyebrow { color: #60a5fa; font-weight: bold; }
-    h1 { font-size: 46px; line-height: 1.2; }
-    h2 { color: #93c5fd; margin-top: 42px; }
-    .highlight {
-      background: #11243e;
-      border: 1px solid #294568;
-      border-radius: 12px;
-      padding: 25px;
-      margin-top: 30px;
-    }
-    footer {
-      text-align: center;
-      padding: 25px;
-      border-top: 1px solid #26364c;
-      color: #94a3b8;
-    }
-    @media(max-width:600px) {
-      h1 { font-size: 34px; }
-      nav a { margin-left: 10px; }
-    }
-  </style>
-</head>
-<body>
-  <header>
-    <div class="logo">AIMLBytes</div>
-    <nav>
-      <a href="/">Home</a>
-      <a href="/about/">About</a>
-      <a href="/#about">About section</a>
-    </nav>
-  </header>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | AIMLBytes - AI, ML & Generative AI</title>
+    <meta name="description" content="Discover AIMLBytes, its focus on Artificial Intelligence, Machine Learning, Generative AI and intelligent enterprise solutions.">
 
-  <main>
-    <p class="eyebrow">ABOUT AIMLBYTES</p>
-    <h1>Making Artificial Intelligence Meaningful for Business</h1>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: #0b1220;
+            color: #e5e7eb;
+            line-height: 1.7;
+        }
+
+        header {
+            background: #111c30;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+            color: #38bdf8;
+            text-decoration: none;
+        }
+
+        nav a {
+            color: #e5e7eb;
+            text-decoration: none;
+            margin-left: 24px;
+            font-size: 15px;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 85px 8% 65px;
+            background: linear-gradient(135deg, #14243c, #0b1220);
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            color: #ffffff;
+            margin-bottom: 18px;
+        }
+
+        .hero h1 span {
+            color: #38bdf8;
+        }
+
+        .hero p {
+            max-width: 850px;
+            margin: auto;
+            font-size: 18px;
+            color: #cbd5e1;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 55px 25px;
+        }
+
+        .section-title {
+            text-align: center;
+            color: #38bdf8;
+            font-size: 28px;
+            margin-bottom: 25px;
+        }
+
+        .intro {
+            text-align: center;
+            max-width: 900px;
+            margin: 0 auto 22px;
+            color: #cbd5e1;
+            font-size: 17px;
+        }
+
+        .highlight {
+            color: #ffffff;
+            font-weight: bold;
+        }
+
+        .focus-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 22px;
+            margin-top: 35px;
+        }
+
+        .focus-card {
+            background: #14243c;
+            padding: 25px;
+            border-radius: 12px;
+            border: 1px solid #263b59;
+        }
+
+        .focus-card h3 {
+            color: #38bdf8;
+            margin-bottom: 12px;
+            font-size: 19px;
+        }
+
+        .focus-card p {
+            color: #cbd5e1;
+            font-size: 15px;
+        }
+
+        .experience {
+            background: #111c30;
+            border-radius: 12px;
+            padding: 30px;
+            margin-top: 30px;
+        }
+
+        .experience ul {
+            padding-left: 22px;
+            color: #cbd5e1;
+        }
+
+        .experience li {
+            margin-bottom: 12px;
+        }
+
+        .certifications {
+            text-align: center;
+            margin-top: 25px;
+            color: #cbd5e1;
+        }
+
+        .certifications p {
+            margin-bottom: 12px;
+        }
+
+        .vision {
+            text-align: center;
+            padding: 65px 8%;
+            background: linear-gradient(135deg, #14243c, #0b1220);
+        }
+
+        .vision h2 {
+            color: #38bdf8;
+            font-size: 29px;
+            margin-bottom: 18px;
+        }
+
+        .vision p {
+            max-width: 850px;
+            margin: auto;
+            color: #e5e7eb;
+            font-size: 18px;
+        }
+
+        .contact-button {
+            display: inline-block;
+            margin-top: 28px;
+            padding: 12px 28px;
+            background: #0284c7;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: bold;
+        }
+
+        .contact-button:hover {
+            background: #0369a1;
+        }
+
+        footer {
+            text-align: center;
+            padding: 22px;
+            background: #070d18;
+            color: #94a3b8;
+            font-size: 14px;
+        }
+
+        @media (max-width: 650px) {
+            header {
+                justify-content: center;
+                gap: 15px;
+            }
+
+            nav {
+                text-align: center;
+            }
+
+            nav a {
+                margin: 0 8px;
+                font-size: 14px;
+            }
+
+            .hero h1 {
+                font-size: 32px;
+            }
+
+            .hero p {
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <a href="/" class="logo">AIMLBytes</a>
+
+    <nav>
+        <a href="/">Home</a>
+        <a href="/#solutions">Solutions</a>
+        <a href="/about/">About</a>
+        <a href="/#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+    <h1>About <span>AIMLBytes</span></h1>
 
     <p>
-      AIMLBytes is an emerging technology initiative focused on
-      Artificial Intelligence, Machine Learning and intelligent
-      enterprise automation.
+        Exploring the possibilities of Artificial Intelligence,
+        Machine Learning and Generative AI to create intelligent
+        solutions for real-world business challenges.
+    </p>
+</section>
+
+<!-- PROFESSIONAL INTRODUCTION -->
+<section class="container">
+
+    <h2 class="section-title">The Experience Behind AIMLBytes</h2>
+
+    <p class="intro">
+        AIMLBytes is driven by a passion for emerging technologies
+        and their potential to transform the way businesses operate.
     </p>
 
-    <div class="highlight">
-      <h2>Our Vision</h2>
-      <p>
-        To help organizations explore and adopt practical AI
-        solutions that improve business processes, decision-making
-        and operational efficiency.
-      </p>
+    <p class="intro">
+        Behind AIMLBytes is a technology professional with
+        <span class="highlight">25+ years of IT experience</span>
+        spanning enterprise technology, solution architecture,
+        application development, integration and digital transformation.
+    </p>
+
+    <p class="intro">
+        Building on this experience, the current focus is on
+        Artificial Intelligence, Machine Learning, Generative AI
+        and intelligent business applications.
+    </p>
+
+</section>
+
+<!-- AI AND ML FOCUS -->
+<section class="container">
+
+    <h2 class="section-title">Areas of Interest & Focus</h2>
+
+    <div class="focus-grid">
+
+        <div class="focus-card">
+            <h3>Artificial Intelligence & ML</h3>
+            <p>
+                Exploring practical AI and Machine Learning
+                applications, predictive models, intelligent
+                decision-making and data-driven solutions.
+            </p>
+        </div>
+
+        <div class="focus-card">
+            <h3>Generative AI</h3>
+            <p>
+                Working with Large Language Models, prompt
+                engineering, Retrieval-Augmented Generation
+                and enterprise Generative AI use cases.
+            </p>
+        </div>
+
+        <div class="focus-card">
+            <h3>Agentic AI</h3>
+            <p>
+                Exploring autonomous AI agents, multi-agent
+                collaboration, intelligent workflows and
+                business process orchestration.
+            </p>
+        </div>
+
+        <div class="focus-card">
+            <h3>Intelligent Automation</h3>
+            <p>
+                Combining AI capabilities with process
+                automation to simplify business operations
+                and improve productivity.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- PROFESSIONAL EXPERIENCE -->
+<section class="container">
+
+    <h2 class="section-title">Professional Background</h2>
+
+    <div class="experience">
+
+        <ul>
+            <li>
+                Over 25 years of experience in enterprise
+                technology and IT solution delivery.
+            </li>
+
+            <li>
+                Experience in solution architecture,
+                application development, enterprise integration
+                and technology transformation.
+            </li>
+
+            <li>
+                Exposure to multiple industries, including
+                manufacturing, automotive, retail, leasing,
+                public sector and healthcare.
+            </li>
+
+            <li>
+                Technical leadership, project delivery,
+                cross-functional collaboration and knowledge sharing.
+            </li>
+
+            <li>
+                Experience in SAP enterprise technologies,
+                supporting the development of intelligent
+                enterprise solutions.
+            </li>
+        </ul>
+
     </div>
 
-    <h2>What We Focus On</h2>
-    <p>
-      We explore Agentic AI, Enterprise AI, Machine Learning,
-      intelligent automation and the integration of AI with
-      enterprise platforms.
+</section>
+
+<!-- CURRENT TECHNOLOGY JOURNEY -->
+<section class="container">
+
+    <h2 class="section-title">Current Technology Journey</h2>
+
+    <p class="intro">
+        The focus is on continuously learning, experimenting
+        and developing solutions using emerging AI technologies
+        alongside enterprise platforms.
     </p>
 
-    <h2>Our Approach</h2>
-    <p>
-      We believe in connecting emerging AI capabilities with
-      real-world business requirements, emphasizing practical
-      applications, responsible adoption and measurable value.
-    </p>
-  </main>
+    <div class="experience">
 
-  <footer>
-    © 2026 AIMLBytes. All rights reserved.
-  </footer>
+        <ul>
+            <li>
+                <strong>AI & Generative AI:</strong>
+                AI/ML applications, LLMs and Generative AI solutions.
+            </li>
+
+            <li>
+                <strong>Agentic AI:</strong>
+                AI agents and intelligent enterprise workflows.
+            </li>
+
+            <li>
+                <strong>Intelligent Automation:</strong>
+                SAP Build Process Automation projects.
+            </li>
+
+            <li>
+                <strong>Enterprise Integration:</strong>
+                SAP Integration Suite projects.
+            </li>
+
+            <li>
+                <strong>Cloud Application Development:</strong>
+                SAP Cloud Application Programming Model (CAP) projects.
+            </li>
+
+        </ul>
+
+    </div>
+
+</section>
+
+<!-- CERTIFICATIONS AND EDUCATION -->
+<section class="container">
+
+    <h2 class="section-title">Certifications & Education</h2>
+
+    <div class="certifications">
+
+        <p>
+            <strong>SAP Certified Generative AI Developer</strong>
+        </p>
+
+        <p>
+            SAP Certified Application Associate – SAP Cloud Platform Integration
+        </p>
+
+        <p>
+            SAP Certified Technology Associate – SAP Process Orchestration
+        </p>
+
+        <p>
+            SAP Certified Development Associate – SAP Fiori Application Developer
+        </p>
+
+        <p>
+            SAP Certified Associate – SAP Activate Project Manager
+        </p>
+
+        <p>
+            <strong>SAP Joule 2.0 Developer Certification – In Progress</strong>
+        </p>
+
+        <p>
+            <strong>Education:</strong> M.Tech in Mechanical Engineering,
+            specialization in Computer Integrated Manufacturing,
+            IIT Madras.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- VISION -->
+<section class="vision">
+
+    <h2>Our Vision</h2>
+
+    <p>
+        To bridge enterprise experience with AI innovation
+        and turn emerging technologies into practical,
+        scalable and meaningful business solutions.
+    </p>
+
+    <a href="mailto:contact@aimlbytes.com" class="contact-button">
+        Connect with AIMLBytes
+    </a>
+
+</section>
+
+<footer>
+    &copy; 2026 AIMLBytes. All Rights Reserved.
+</footer>
+
 </body>
 </html>
